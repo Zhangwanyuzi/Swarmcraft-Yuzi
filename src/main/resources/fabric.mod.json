@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "swarmcraft",
+  "version": "${version}",
+  "name": "蜂群创造",
+  "description": "蜂群创造：自动采集 / 合成 / 冶炼 / 搭桥的协助生存模组。作者：bilibili 章丸鱼子QQQQ",
+  "authors": ["bilibili 章丸鱼子QQQQ"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.swarm.SwarmMod"],
+    "client": ["com.swarm.client.SwarmClient"]
+  },
+  "mixins": ["swarm.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
